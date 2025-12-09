@@ -1,0 +1,21 @@
+{
+    "user_profile": {
+        "leetcode_handle": "CodeNoJutsu",
+        "codeforces_handle": ""
+    },
+    "leetcode_stats": {
+        "total_solved": 505,
+        "easy_solved": 283,
+        "medium_solved": 202,
+        "hard_solved": 20,
+        "ranking": 164793
+    },
+    "codeforces_stats": {
+        "info": {
+            "error": "Codeforces user not found"
+        },
+        "analytics": {
+            "error": "Failed to fetch submissions"
+        }
+    }
+}

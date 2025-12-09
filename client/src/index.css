@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-slate-50 text-slate-900;
+}
+
+/* REACT CALENDAR HEATMAP OVERRIDES */
+.react-calendar-heatmap text {
+  font-size: 10px;
+  fill: #64748b;
+}
+
+.react-calendar-heatmap .react-calendar-heatmap-weekday-labels {
+  transform: translate(0, 10px);
+}
+
+/* Empty squares */
+.react-calendar-heatmap .color-empty {
+  fill: #1e293b; /* Dark-border color */
+  stroke: #0f172a; /* Dark-bg color */
+  stroke-width: 2px;
+  rx: 2px;
+}
+
+/* Filled squares (Base style, overridden by inline classForValue) */
+.react-calendar-heatmap rect {
+  rx: 2px;
+  stroke: #0f172a;
+  stroke-width: 2px;
+  transition: all 0.2s ease;
+}
+
+.react-calendar-heatmap rect:hover {
+  stroke: #fff;
+  stroke-width: 1px;
+}

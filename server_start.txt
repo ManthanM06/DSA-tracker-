@@ -1,0 +1,11 @@
+need to have 3 separte terminals 
+
+1) ml engine : 
+start the ve : source .venv/Scripts/activate 
+uvicorn api.main:app --reload
+
+2) server :
+npm run dev
+
+3)client :
+npm run dev 

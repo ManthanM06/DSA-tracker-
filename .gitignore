@@ -1,0 +1,19 @@
+# --- Dependencies ---
+node_modules/
+/server/node_modules
+
+# --- Python ---
+__pycache__/
+*.pyc
+venv/
+/ml_engine/venv
+
+# --- Environment Variables (CRITICAL) ---
+.env
+.env.local
+.env.*
+/server/.env
+
+# --- OS Files ---
+.DS_Store
+Thumbs.db
